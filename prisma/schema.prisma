@@ -22,6 +22,8 @@ model User {
   updatedAt     DateTime  @updatedAt
   sessions      Session[]
   accounts      Account[]
+  todoLists     TodoList[]
+  sharedLists   TodoListShare[]
 
   @@unique([email])
   @@map("user")
@@ -73,4 +75,46 @@ model Verification {
 
   @@index([identifier])
   @@map("verification")
+}
+
+model TodoList {
+  id        String     @id @default(cuid())
+  name      String
+  userId    String
+  user      User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  items     TodoItem[]
+  shares    TodoListShare[]
+  createdAt DateTime   @default(now())
+  updatedAt DateTime   @updatedAt
+
+  @@index([userId])
+  @@map("todo_list")
+}
+
+model TodoItem {
+  id        String   @id @default(cuid())
+  text      String
+  isDone    Boolean  @default(false)
+  position  Int      @default(0)
+  dueAt     DateTime?
+  listId    String
+  list      TodoList @relation(fields: [listId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([listId, position])
+  @@map("todo_item")
+}
+
+model TodoListShare {
+  id        String   @id @default(cuid())
+  listId    String
+  list      TodoList @relation(fields: [listId], references: [id], onDelete: Cascade)
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+
+  @@unique([listId, userId])
+  @@index([userId])
+  @@map("todo_list_share")
 }
