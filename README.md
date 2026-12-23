@@ -1,4 +1,4 @@
-# Todo
+# CivicAi Todo
 
 A responsive, multi-list to-do app built with Next.js, Better Auth, Prisma, PostgreSQL, and TanStack Query. Each account can only access its own lists and tasks.
 

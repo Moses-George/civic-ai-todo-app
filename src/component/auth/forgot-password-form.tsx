@@ -56,8 +56,8 @@ export function ForgotPasswordForm() {
           <span className="sr-only">Back to sign in</span>
         </Link>
         <div className="mx-auto max-w-[460px] text-center">
-          <p className="mb-6 ml-[0.42em] text-xl font-bold tracking-[0.42em] text-accent">
-            TODO
+          <p className="mb-6 text-xl font-bold tracking-tight text-accent">
+            CivicAi Todo
           </p>
           {submitted ? (
             <>

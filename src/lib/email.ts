@@ -41,9 +41,9 @@ export async function sendPasswordResetEmail({
   await transport.sendMail({
     from,
     to: email,
-    subject: "Reset your Todo password",
-    text: `Hello ${name},\n\nUse this link to reset your Todo password. It expires in one hour:\n${url}\n\nIf you did not request this, you can ignore this email.`,
-    html: `<p>Hello ${escapeHtml(name)},</p><p>Use the link below to reset your Todo password. It expires in one hour.</p><p><a href="${escapeHtml(url)}">Reset your password</a></p><p>If you did not request this, you can ignore this email.</p>`,
+    subject: "Reset your CivicAi Todo password",
+    text: `Hello ${name},\n\nUse this link to reset your CivicAi Todo password. It expires in one hour:\n${url}\n\nIf you did not request this, you can ignore this email.`,
+    html: `<p>Hello ${escapeHtml(name)},</p><p>Use the link below to reset your CivicAi Todo password. It expires in one hour.</p><p><a href="${escapeHtml(url)}">Reset your password</a></p><p>If you did not request this, you can ignore this email.</p>`,
   });
 }
 

@@ -67,7 +67,7 @@ export async function POST(request: Request, context: RouteContext) {
   });
   if (!recipient) {
     return Response.json(
-      { error: "No Todo account uses that email address." },
+      { error: "No CivicAi Todo account uses that email address." },
       { status: 404 },
     );
   }

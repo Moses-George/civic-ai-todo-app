@@ -154,7 +154,7 @@ export function TodoItemRow({
               }}
               type="button"
             >
-              <Pencil aria-hidden="true" size={15} />
+              <Pencil aria-hidden="true" size={17} />
             </button>
             <button
               aria-label={`Delete ${item.text}`}

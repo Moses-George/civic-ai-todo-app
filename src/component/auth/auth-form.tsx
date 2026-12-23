@@ -97,11 +97,11 @@ export function AuthForm({ mode }: AuthFormProps) {
         </Link>
         <div className="w-full max-w-[560px] text-center">
           <Link
-            aria-label="Todo home"
-            className="mb-7 inline-block ml-[0.42em] text-[22px] font-bold tracking-[0.42em] text-accent"
+            aria-label="CivicAi Todo home"
+            className="mb-7 inline-block text-[22px] font-bold tracking-tight text-accent"
             href="/"
           >
-            TODO
+            CivicAi Todo
           </Link>
           <p className="mb-3 text-xs font-bold tracking-[0.16em] text-violet-700">
             YOUR DAY, A LITTLE MORE ORGANIZED
@@ -201,7 +201,7 @@ export function AuthForm({ mode }: AuthFormProps) {
                 Forgot password?
               </Link>
             )}
-            {isSignUp ? "Already have an account?" : "New to Todo?"}{" "}
+            {isSignUp ? "Already have an account?" : "New to CivicAi Todo?"}{" "}
             <Link
               className="font-bold text-violet-800 hover:underline"
               href={isSignUp ? "/signin" : "/signup"}

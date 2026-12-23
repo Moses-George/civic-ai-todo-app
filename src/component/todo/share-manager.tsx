@@ -55,7 +55,7 @@ export function ShareManager({ listId, onClose }: ShareManagerProps) {
             Share this list
           </h2>
           <p className="mt-1 text-sm text-muted">
-            Add someone with an existing Todo account.
+            Add someone with an existing CivicAi Todo account.
           </p>
         </div>
         <button

@@ -20,8 +20,8 @@ export function TodoHeader({
   return (
     <header className="flex items-center justify-between text-white">
       <div>
-        <p className="mb-2 ml-[0.42em] text-[29px] font-bold tracking-[0.42em] sm:text-[34px]">
-          TODO
+        <p className="mb-2 text-[24px] font-bold tracking-tight sm:text-[32px]">
+          CivicAi Todo
         </p>
         <p className="hidden text-[15px] opacity-85 sm:block">
           Make room for what matters.

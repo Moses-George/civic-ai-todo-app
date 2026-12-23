@@ -10,13 +10,13 @@ const josefinSans = Josefin_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Todo — make room for what matters",
+  title: "CivicAi Todo",
   description: "Simple, secure to-do lists that stay in sync wherever you go.",
   metadataBase: new URL(
     process.env.BETTER_AUTH_URL || "http://localhost:3000",
   ),
   openGraph: {
-    title: "Todo — make room for what matters",
+    title: "CivicAi Todo",
     description: "Simple, secure to-do lists that stay in sync wherever you go.",
     type: "website",
     images: [
@@ -24,13 +24,13 @@ export const metadata: Metadata = {
         url: "/social_preview.jpg",
         width: 1200,
         height: 630,
-        alt: "CivicAI team to-do app",
+        alt: "CivicAi Todo app",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Todo — make room for what matters",
+    title: "CivicAi Todo",
     description: "Simple, secure to-do lists that stay in sync wherever you go.",
     images: ["/social_preview.jpg"],
   },

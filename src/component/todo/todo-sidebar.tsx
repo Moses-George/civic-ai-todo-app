@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { Check, ListPlus, Plus } from "lucide-react";
+import { Check, ChevronRight, ChevronRightCircle, ListPlus, Plus } from "lucide-react";
 import type { TodoList } from "@/lib/todo-api";
 
 type TodoSidebarProps = {
@@ -98,17 +98,27 @@ export function TodoSidebar({
                   onClick={() => onSelect(list.id)}
                   type="button"
                 >
-                  <span className="truncate">{list.name}</span>
+                  <div className="flex items-center gap-2">
+                    {/* <div className="flex-1 min-w-0 overflow-hidden"> */}
+                      <span className="block truncate md:whitespace-normal md:max-w-none max-w-[20ch]">
+                        {list.name}
+                      </span>
+                    {/* </div> */}
+                    <span className="text-[12px] px-2.5 py-1 bg-gray-200 rounded-full">
+                      {list.openCount}
+                    </span>
+                  </div>
                   <span className="flex shrink-0 items-center gap-1.5 text-xs text-muted">
-                    {activeListId === list.id && (
+                    {/* {activeListId === list.id && (
                       <Check
                         aria-hidden="true"
                         className="text-accent"
                         size={16}
                       />
-                    )}
+                    )} */}
                     {!list.isOwner && <span>Shared</span>}
-                    <span>{list.openCount}</span>
+                    {/* <span>{list.openCount}</span> */}
+                    <ChevronRight color="" className="text-gray-400" />
                   </span>
                 </button>
               </li>

@@ -63,8 +63,8 @@ export function ResetPasswordForm() {
         aria-labelledby="reset-title"
         className="w-full max-w-[650px] bg-white px-6 py-12 shadow-[0_24px_70px_rgb(53_45_100_/_10%)] sm:px-12 sm:py-16"
       >
-        <p className="mb-5 ml-[0.42em] text-center text-xl font-bold tracking-[0.42em] text-accent">
-          TODO
+        <p className="mb-5 text-center text-xl font-bold tracking-tight text-accent">
+          CivicAi Todo
         </p>
         <h1
           className="text-center text-3xl font-bold tracking-tight text-slate-900"
