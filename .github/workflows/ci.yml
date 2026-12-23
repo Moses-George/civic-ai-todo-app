@@ -22,12 +22,12 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm db:generate
         env:
-          DATABASE_URL: postgresql://postgres:postgres@localhost:5432/todo?schema=public
+          DATABASE_URL: ${{ secrets.CI_DATABASE_URL }}
       - run: pnpm lint
       - run: pnpm test
       - run: pnpm exec tsc --noEmit
       - run: pnpm build
         env:
-          DATABASE_URL: postgresql://postgres:postgres@localhost:5432/todo?schema=public
-          BETTER_AUTH_SECRET: ci-only-secret-ci-only-secret-ci-only-secret
-          BETTER_AUTH_URL: http://localhost:3000
+          DATABASE_URL: ${{ secrets.CI_DATABASE_URL }}
+          BETTER_AUTH_SECRET: ${{ secrets.CI_BETTER_AUTH_SECRET }}
+          BETTER_AUTH_URL: ${{ vars.CI_BETTER_AUTH_URL }}
